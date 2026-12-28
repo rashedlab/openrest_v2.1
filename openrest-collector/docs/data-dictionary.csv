@@ -1,0 +1,29 @@
+field,type,definition
+id,uuid,Unique observation identifier (not permanent facility ID)
+schema_version,string,Schema version
+observed_at,ISO8601 UTC,Time record saved
+latitude,decimal,WGS84 latitude
+longitude,decimal,WGS84 longitude
+location_source,enum,device_gps or manual
+gps_accuracy_m,number or null,Device reported horizontal accuracy in meters
+gps_fix_time,ISO8601 UTC or null,Time of GPS fix
+facility_type,enum,bench shelter parklet bus_stop indoor picnic other
+place_name,string,Optional public landmark
+capacity,integer or null,Estimated people seated
+seat_height_cm,number or null,Measured seat height in cm
+condition,enum,unknown good fair poor
+material,enum,unknown wood metal stone plastic mixed other
+access_hours,string,Optional restrictions and hours (unreviewed)
+notes,string,Optional private notes (unreviewed)
+backrest,enum,yes no unknown
+armrests,enum,yes no unknown
+shelter,enum,yes no unknown for fixed overhead shelter
+free_access,enum,yes no unknown for access without payment
+step_free,enum,yes no unknown for observed approach
+wheelchair_space,enum,yes no unknown for adjacent space
+source,string,field_survey
+verification_status,enum,pending in local records
+consent_version,string,Version of contributor agreement
+consent_at,ISO8601 UTC,Consent confirmation timestamp
+photo_files,array,Relative JPEG paths in private ZIP
+survey_target_id,string,Optional private ID of the candidate that prompted the visit (never published)
