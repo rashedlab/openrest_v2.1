@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType-shelter">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType"/>
+    <skos:notation>shelter</skos:notation>
+    <skos:prefLabel xml:lang="en">Covered rest area</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">屋根付き休憩所</skos:prefLabel>
+    <rdfs:seeAlso rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dshelter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#LocationSource-device_gps">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#LocationSource"/>
+    <skos:notation>device_gps</skos:notation>
+    <skos:prefLabel xml:lang="en">Device GPS</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">端末GPS</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition-good">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition"/>
+    <skos:notation>good</skos:notation>
+    <skos:prefLabel xml:lang="en">Good</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">良好</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Collection source</rdfs:label>
+    <rdfs:label xml:lang="ja">収集方法</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#armrests">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Armrests</rdfs:label>
+    <rdfs:label xml:lang="ja">肘掛け</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+    <rdfs:seeAlso rdf:resource="https://wiki.openstreetmap.org/wiki/Key:armrest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#LocationSource-manual">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#LocationSource"/>
+    <skos:notation>manual</skos:notation>
+    <skos:prefLabel xml:lang="en">Manual positioning</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">手動位置指定</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material-unknown">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material"/>
+    <skos:notation>unknown</skos:notation>
+    <skos:prefLabel xml:lang="en">Unknown</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">不明</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Verification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:label xml:lang="en">Review status</rdfs:label>
+    <rdfs:label xml:lang="ja">審査状態</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#locationSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Positioning method</rdfs:label>
+    <rdfs:label xml:lang="ja">位置取得方法</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">OpenRest Ontology</rdfs:label>
+    <rdfs:label xml:lang="ja">OpenRest 休憩施設オントロジー</rdfs:label>
+    <owl:versionInfo>1.0.0</owl:versionInfo>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dct:creator>OpenRest Japan / Rashed Lab</dct:creator>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType-bus_stop">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType"/>
+    <skos:notation>bus_stop</skos:notation>
+    <skos:prefLabel xml:lang="en">Bus stop seating</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">バス停座席</skos:prefLabel>
+    <rdfs:seeAlso rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:highway%3Dbus_stop"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material-metal">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material"/>
+    <skos:notation>metal</skos:notation>
+    <skos:prefLabel xml:lang="en">Metal</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">金属</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#inRelease">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:label xml:lang="en">Included in release</rdfs:label>
+    <rdfs:label xml:lang="ja">収録リリース</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material-wood">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material"/>
+    <skos:notation>wood</skos:notation>
+    <skos:prefLabel xml:lang="en">Wood</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">木材</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#wheelchairSpace">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Observed adjacent wheelchair space</rdfs:label>
+    <rdfs:label xml:lang="ja">隣接車椅子スペース（観察）</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+    <rdfs:comment xml:lang="en">Observed adjacent space; not a guarantee of accessibility.</rdfs:comment>
+    <rdfs:comment xml:lang="ja">隣接空間の観察結果であり、利用可能性を保証しない。</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Presence-unknown">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Presence"/>
+    <skos:notation>unknown</skos:notation>
+    <skos:prefLabel xml:lang="en">Unknown or unobserved</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">不明・未確認</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#backrest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Backrest</rdfs:label>
+    <rdfs:label xml:lang="ja">背もたれ</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+    <rdfs:seeAlso rdf:resource="https://wiki.openstreetmap.org/wiki/Key:backrest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material-mixed">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material"/>
+    <skos:notation>mixed</skos:notation>
+    <skos:prefLabel xml:lang="en">Mixed materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">複合材</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType-indoor">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType"/>
+    <skos:notation>indoor</skos:notation>
+    <skos:prefLabel xml:lang="en">Indoor seating</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">屋内座席</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#shelter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Fixed overhead shelter</rdfs:label>
+    <rdfs:label xml:lang="ja">固定屋根</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType-parklet">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType"/>
+    <skos:notation>parklet</skos:notation>
+    <skos:prefLabel xml:lang="en">Parklet</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">パークレット</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Source-field_survey">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Source"/>
+    <skos:notation>field_survey</skos:notation>
+    <skos:prefLabel xml:lang="en">Field survey</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">現地調査</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#verificationStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Review status</rdfs:label>
+    <rdfs:label xml:lang="ja">審査状態</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#RestingFacility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Resting facility</rdfs:label>
+    <rdfs:label xml:lang="ja">休憩施設</rdfs:label>
+    <rdfs:comment xml:lang="en">A persistent identity for a publicly accessible resting facility.</rdfs:comment>
+    <rdfs:comment xml:lang="ja">一般利用可能な休憩施設の継続的な識別子。</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.opengis.net/ont/geosparql#Feature"/>
+    <rdfs:subClassOf rdf:resource="https://schema.org/Place"/>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">Survey observation</rdfs:label>
+    <rdfs:label xml:lang="ja">現地観察記録</rdfs:label>
+    <rdfs:comment xml:lang="en">A dated, approved record of the observed facility attributes, not a live state.</rdfs:comment>
+    <rdfs:comment xml:lang="ja">観察日時点の承認済み施設属性。リアルタイム状態ではない。</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#facilityType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Facility type</rdfs:label>
+    <rdfs:label xml:lang="ja">施設種別</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition-fair">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition"/>
+    <skos:notation>fair</skos:notation>
+    <skos:prefLabel xml:lang="en">Fair</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">普通</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#freeAccess">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Free public access</rdfs:label>
+    <rdfs:label xml:lang="ja">無料一般利用</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+    <rdfs:comment xml:lang="en">Public release requires observed free public access.</rdfs:comment>
+    <rdfs:comment xml:lang="ja">公開データは無料一般利用が確認されたものに限る。</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material-stone">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material"/>
+    <skos:notation>stone</skos:notation>
+    <skos:prefLabel xml:lang="en">Stone</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">石材</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:label xml:lang="en">Condition categories</rdfs:label>
+    <rdfs:label xml:lang="ja">状態区分</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:label xml:lang="en">Materials</rdfs:label>
+    <rdfs:label xml:lang="ja">材質</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#observationIdentifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Observation identifier</rdfs:label>
+    <rdfs:label xml:lang="ja">観察識別子</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#seatHeightCentimetres">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">Measured seat height (cm)</rdfs:label>
+    <rdfs:label xml:lang="ja">実測座面高（cm）</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#gpsAccuracyMetres">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="en">Reported GPS accuracy (m)</rdfs:label>
+    <rdfs:label xml:lang="ja">GPS精度（m）</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#observedDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+    <rdfs:label xml:lang="en">Observation date (JST)</rdfs:label>
+    <rdfs:label xml:lang="ja">観察日（日本時間）</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#observedGeometry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.opengis.net/ont/geosparql#Geometry"/>
+    <rdfs:label xml:lang="en">Observed position</rdfs:label>
+    <rdfs:label xml:lang="ja">観察位置</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material-plastic">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material"/>
+    <skos:notation>plastic</skos:notation>
+    <skos:prefLabel xml:lang="en">Plastic</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">プラスチック</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType-bench">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType"/>
+    <skos:notation>bench</skos:notation>
+    <skos:prefLabel xml:lang="en">Bench</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">ベンチ</skos:prefLabel>
+    <rdfs:seeAlso rdf:resource="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dbench"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Presence-no">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Presence"/>
+    <skos:notation>no</skos:notation>
+    <skos:prefLabel xml:lang="en">Observed absent</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">なし</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#stepFreeApproach">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Observed step-free approach</rdfs:label>
+    <rdfs:label xml:lang="ja">段差のない進入経路（観察）</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+    <rdfs:comment xml:lang="en">Observed approach only; not accessibility certification.</rdfs:comment>
+    <rdfs:comment xml:lang="ja">観察結果であり、バリアフリー認証ではない。</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType-picnic">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType"/>
+    <skos:notation>picnic</skos:notation>
+    <skos:prefLabel xml:lang="en">Picnic seating</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">ピクニック座席</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#material">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Seating material</rdfs:label>
+    <rdfs:label xml:lang="ja">座席材質</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#seatingCapacity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="en">Estimated seating capacity (persons)</rdfs:label>
+    <rdfs:label xml:lang="ja">推定着席人数（人）</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+    <rdfs:comment xml:lang="en">Estimated capacity, not current seat availability.</rdfs:comment>
+    <rdfs:comment xml:lang="ja">推定着席人数であり、現在の空席数ではない。</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Presence-yes">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Presence"/>
+    <skos:notation>yes</skos:notation>
+    <skos:prefLabel xml:lang="en">Observed present</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">あり</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#facilityIdentifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#RestingFacility"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="en">Facility identifier</rdfs:label>
+    <rdfs:label xml:lang="ja">施設識別子</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Presence">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:label xml:lang="en">Observation states</rdfs:label>
+    <rdfs:label xml:lang="ja">観察状態</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#latestObservation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#RestingFacility"/>
+    <rdfs:range rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:label xml:lang="en">Latest approved observation</rdfs:label>
+    <rdfs:label xml:lang="ja">最新承認済み観察</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#LocationSource-unknown">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#LocationSource"/>
+    <skos:notation>unknown</skos:notation>
+    <skos:prefLabel xml:lang="en">Unknown</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">不明</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#recordCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="en">Published facility count</rdfs:label>
+    <rdfs:label xml:lang="ja">公開施設数</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material-other">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Material"/>
+    <skos:notation>other</skos:notation>
+    <skos:prefLabel xml:lang="en">Other material</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">その他</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#condition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:label xml:lang="en">Physical condition</rdfs:label>
+    <rdfs:label xml:lang="ja">状態</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:label xml:lang="en">Facility types</rdfs:label>
+    <rdfs:label xml:lang="ja">施設種別</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition-poor">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition"/>
+    <skos:notation>poor</skos:notation>
+    <skos:prefLabel xml:lang="en">Poor</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">不良</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#observedFacility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#SurveyObservation"/>
+    <rdfs:range rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#RestingFacility"/>
+    <rdfs:label xml:lang="en">Observed facility</rdfs:label>
+    <rdfs:label xml:lang="ja">観察対象施設</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType-other">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#FacilityType"/>
+    <skos:notation>other</skos:notation>
+    <skos:prefLabel xml:lang="en">Other resting facility</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">その他休憩施設</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Verification-approved">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Verification"/>
+    <skos:notation>approved</skos:notation>
+    <skos:prefLabel xml:lang="en">Approved for publication</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">公開承認済み</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Source">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:label xml:lang="en">Collection sources</rdfs:label>
+    <rdfs:label xml:lang="ja">収集方法</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#LocationSource">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:label xml:lang="en">Positioning methods</rdfs:label>
+    <rdfs:label xml:lang="ja">位置取得方法</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition-unknown">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://rashedlab.github.io/openrest-ontology/ontology.ttl#Condition"/>
+    <skos:notation>unknown</skos:notation>
+    <skos:prefLabel xml:lang="en">Unknown</skos:prefLabel>
+    <skos:prefLabel xml:lang="ja">不明</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

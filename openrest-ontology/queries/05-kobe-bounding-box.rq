@@ -1,0 +1,8 @@
+PREFIX or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#>
+PREFIX wgs: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+# Illustrative central Kobe bounding box, not municipal boundary or walking distance.
+SELECT ?facility ?lat ?lon WHERE {
+  ?facility or:latestObservation/or:observedGeometry ?point .
+  ?point wgs:lat ?lat ; wgs:long ?lon .
+  FILTER(?lat >= 34.67 && ?lat <= 34.71 && ?lon >= 135.16 && ?lon <= 135.22)
+}

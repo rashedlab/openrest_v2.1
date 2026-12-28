@@ -1,0 +1,239 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenRest public release v1.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "release_date",
+    "release_version",
+    "schema_version",
+    "license",
+    "attribution",
+    "record_count",
+    "records"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "release_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "release_version": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.1"
+    },
+    "license": {
+      "const": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "attribution": {
+      "type": "string"
+    },
+    "record_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "observation_id",
+          "observed_date",
+          "latitude",
+          "longitude",
+          "location_source",
+          "gps_accuracy_m",
+          "facility_type",
+          "capacity",
+          "seat_height_cm",
+          "backrest",
+          "armrests",
+          "shelter",
+          "free_access",
+          "step_free",
+          "wheelchair_space",
+          "condition",
+          "material",
+          "source",
+          "verification_status",
+          "license"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Stable public facility identifier; defaults to first approved observation ID.",
+            "pattern": "^(?![Dd][Ee][Mm][Oo]-|[Tt][Ee][Ss][Tt]-|[Kk][Oo][Bb][Ee]-|[Oo][Ss][Mm]-|[Aa][Ii][Zz][Uu]-)[A-Za-z0-9][A-Za-z0-9_-]{0,79}$"
+          },
+          "observation_id": {
+            "type": "string",
+            "description": "Identifier of latest accepted observation.",
+            "pattern": "^(?![Dd][Ee][Mm][Oo]-|[Tt][Ee][Ss][Tt]-|[Kk][Oo][Bb][Ee]-|[Oo][Ss][Mm]-|[Aa][Ii][Zz][Uu]-)[A-Za-z0-9][A-Za-z0-9_-]{0,79}$"
+          },
+          "observed_date": {
+            "type": "string",
+            "description": "JST date of observation; legacy date retained for older imports.",
+            "format": "date"
+          },
+          "latitude": {
+            "type": "number",
+            "description": "WGS84 latitude in degrees.",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "longitude": {
+            "type": "number",
+            "description": "WGS84 longitude in degrees.",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "location_source": {
+            "type": "string",
+            "description": "device_gps, manual or unknown.",
+            "enum": [
+              "device_gps",
+              "manual",
+              "unknown"
+            ]
+          },
+          "gps_accuracy_m": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Device-reported accuracy in meters; null if unavailable.",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "facility_type": {
+            "type": "string",
+            "description": "bench, shelter, parklet, bus_stop, indoor, picnic, other.",
+            "enum": [
+              "bench",
+              "bus_stop",
+              "indoor",
+              "other",
+              "parklet",
+              "picnic",
+              "shelter"
+            ]
+          },
+          "capacity": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Estimated number of people seated; null if unknown.",
+            "minimum": 1,
+            "maximum": 10000
+          },
+          "seat_height_cm": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Measured seat height in cm; null if not measured.",
+            "minimum": 0,
+            "maximum": 300
+          },
+          "backrest": {
+            "type": "string",
+            "description": "Backrest; yes, no, unknown.",
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "armrests": {
+            "type": "string",
+            "description": "Armrests; yes, no, unknown.",
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "shelter": {
+            "type": "string",
+            "description": "Fixed overhead shelter; yes, no, unknown.",
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "free_access": {
+            "type": "string",
+            "description": "Free public access (must be yes for publication); yes, no, unknown.",
+            "enum": [
+              "yes"
+            ]
+          },
+          "step_free": {
+            "type": "string",
+            "description": "Observed step-free approach, not certification; yes, no, unknown.",
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "wheelchair_space": {
+            "type": "string",
+            "description": "Observed adjacent wheelchair space; yes, no, unknown.",
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          },
+          "condition": {
+            "type": "string",
+            "description": "good, fair, poor, unknown.",
+            "enum": [
+              "good",
+              "fair",
+              "poor",
+              "unknown"
+            ]
+          },
+          "material": {
+            "type": "string",
+            "description": "wood, metal, stone, plastic, mixed, other, unknown.",
+            "enum": [
+              "wood",
+              "metal",
+              "stone",
+              "plastic",
+              "mixed",
+              "other",
+              "unknown"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "description": "field_survey only.",
+            "const": "field_survey"
+          },
+          "verification_status": {
+            "type": "string",
+            "description": "approved only.",
+            "const": "approved"
+          },
+          "license": {
+            "type": "string",
+            "description": "CC BY 4.0 URL.",
+            "const": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      }
+    }
+  }
+}

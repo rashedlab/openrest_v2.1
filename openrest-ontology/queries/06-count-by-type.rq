@@ -1,0 +1,6 @@
+PREFIX or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?type ?label (COUNT(DISTINCT ?facility) AS ?count) WHERE {
+  ?facility or:latestObservation/or:facilityType ?type .
+  ?type skos:prefLabel ?label . FILTER(lang(?label) = "ja")
+} GROUP BY ?type ?label ORDER BY DESC(?count)

@@ -1,0 +1,5 @@
+PREFIX or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#>
+SELECT ?facility ?date WHERE {
+  ?facility or:latestObservation ?obs .
+  ?obs or:stepFreeApproach or:Presence-yes ; or:backrest or:Presence-yes ; or:observedDate ?date .
+}

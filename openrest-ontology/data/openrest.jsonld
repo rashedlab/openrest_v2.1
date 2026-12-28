@@ -1,0 +1,129 @@
+[
+  {
+    "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.ttl#distribution-openrest.ttl",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    ]
+  },
+  {
+    "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.ttl#distribution-openrest.rdf",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/rdf+xml"
+      }
+    ]
+  },
+  {
+    "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.ttl#distribution-openrest.jsonld",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    ]
+  },
+  {
+    "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.ttl#release-2026-12-28.4f53cda18c2b",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Dataset"
+    ],
+    "http://purl.org/dc/terms/conformsTo": [
+      {
+        "@id": "https://rashedlab.github.io/openrest-ontology/ontology.ttl"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-12-28"
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://purl.org/dc/terms/publisher": [
+      {
+        "@value": "OpenRest Japan / Rashed Lab"
+      }
+    ],
+    "http://purl.org/dc/terms/rights": [
+      {
+        "@value": "OpenRest Japan / Rashed Lab"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "OpenRest Japan — approved public resting places"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#distribution": [
+      {
+        "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.ttl#distribution-openrest.ttl"
+      },
+      {
+        "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.ttl#distribution-openrest.jsonld"
+      },
+      {
+        "@id": "https://rashedlab.github.io/openrest-ontology/data/openrest.ttl#distribution-openrest.rdf"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#version": [
+      {
+        "@value": "2026-12-28.4f53cda18c2b"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasDerivedFrom": [
+      {
+        "@id": "https://rashedlab.github.io/openrest-dataset/data/openrest.json"
+      }
+    ],
+    "https://rashedlab.github.io/openrest-ontology/ontology.ttl#recordCount": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 0
+      }
+    ]
+  }
+]

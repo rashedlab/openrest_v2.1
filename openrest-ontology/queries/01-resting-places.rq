@@ -1,0 +1,9 @@
+PREFIX or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#>
+PREFIX wgs: <http://www.w3.org/2003/01/geo/wgs84_pos#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?facility ?typeLabel ?lat ?lon ?date WHERE {
+  ?facility a or:RestingFacility ; or:latestObservation ?obs .
+  ?obs or:facilityType ?type ; or:observedDate ?date ; or:observedGeometry ?point .
+  ?point wgs:lat ?lat ; wgs:long ?lon .
+  ?type skos:prefLabel ?typeLabel . FILTER(lang(?typeLabel) = "en")
+} ORDER BY ?facility

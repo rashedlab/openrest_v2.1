@@ -1,0 +1,36 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rest: <https://rashedlab.github.io/openrest-ontology/data/openrest.ttl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+rest:release-2026-12-28.4f53cda18c2b a dcat:Dataset ;
+    dct:conformsTo <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    dct:issued "2026-12-28"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "OpenRest Japan / Rashed Lab" ;
+    dct:rights "OpenRest Japan / Rashed Lab" ;
+    dct:title "OpenRest Japan — approved public resting places" ;
+    dcat:distribution rest:distribution-openrest.jsonld,
+        rest:distribution-openrest.rdf,
+        rest:distribution-openrest.ttl ;
+    dcat:version "2026-12-28.4f53cda18c2b" ;
+    prov:wasDerivedFrom <https://rashedlab.github.io/openrest-dataset/data/openrest.json> ;
+    or:recordCount 0 .
+
+rest:distribution-openrest.jsonld a dcat:Distribution ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://rashedlab.github.io/openrest-ontology/data/openrest.jsonld> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> .
+
+rest:distribution-openrest.rdf a dcat:Distribution ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://rashedlab.github.io/openrest-ontology/data/openrest.rdf> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> .
+
+rest:distribution-openrest.ttl a dcat:Distribution ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:downloadURL <https://rashedlab.github.io/openrest-ontology/data/openrest.ttl> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> .
+

@@ -1,0 +1,6 @@
+PREFIX or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#>
+SELECT ?facility ?date ?accuracy WHERE {
+  ?facility or:latestObservation ?obs . ?obs or:observedDate ?date .
+  OPTIONAL { ?obs or:gpsAccuracyMetres ?accuracy }
+  FILTER(!BOUND(?accuracy) || ?accuracy > 20 || EXISTS { ?obs or:condition or:Condition-poor })
+} ORDER BY ?date

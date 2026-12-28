@@ -1,0 +1,393 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+or:Condition-fair a skos:Concept ;
+    skos:inScheme or:Condition ;
+    skos:notation "fair" ;
+    skos:prefLabel "Fair"@en,
+        "普通"@ja .
+
+or:Condition-good a skos:Concept ;
+    skos:inScheme or:Condition ;
+    skos:notation "good" ;
+    skos:prefLabel "Good"@en,
+        "良好"@ja .
+
+or:Condition-poor a skos:Concept ;
+    skos:inScheme or:Condition ;
+    skos:notation "poor" ;
+    skos:prefLabel "Poor"@en,
+        "不良"@ja .
+
+or:Condition-unknown a skos:Concept ;
+    skos:inScheme or:Condition ;
+    skos:notation "unknown" ;
+    skos:prefLabel "Unknown"@en,
+        "不明"@ja .
+
+or:FacilityType-bench a skos:Concept ;
+    rdfs:seeAlso <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dbench> ;
+    skos:inScheme or:FacilityType ;
+    skos:notation "bench" ;
+    skos:prefLabel "Bench"@en,
+        "ベンチ"@ja .
+
+or:FacilityType-bus_stop a skos:Concept ;
+    rdfs:seeAlso <https://wiki.openstreetmap.org/wiki/Tag:highway%3Dbus_stop> ;
+    skos:inScheme or:FacilityType ;
+    skos:notation "bus_stop" ;
+    skos:prefLabel "Bus stop seating"@en,
+        "バス停座席"@ja .
+
+or:FacilityType-indoor a skos:Concept ;
+    skos:inScheme or:FacilityType ;
+    skos:notation "indoor" ;
+    skos:prefLabel "Indoor seating"@en,
+        "屋内座席"@ja .
+
+or:FacilityType-other a skos:Concept ;
+    skos:inScheme or:FacilityType ;
+    skos:notation "other" ;
+    skos:prefLabel "Other resting facility"@en,
+        "その他休憩施設"@ja .
+
+or:FacilityType-parklet a skos:Concept ;
+    skos:inScheme or:FacilityType ;
+    skos:notation "parklet" ;
+    skos:prefLabel "Parklet"@en,
+        "パークレット"@ja .
+
+or:FacilityType-picnic a skos:Concept ;
+    skos:inScheme or:FacilityType ;
+    skos:notation "picnic" ;
+    skos:prefLabel "Picnic seating"@en,
+        "ピクニック座席"@ja .
+
+or:FacilityType-shelter a skos:Concept ;
+    rdfs:seeAlso <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dshelter> ;
+    skos:inScheme or:FacilityType ;
+    skos:notation "shelter" ;
+    skos:prefLabel "Covered rest area"@en,
+        "屋根付き休憩所"@ja .
+
+or:LocationSource-device_gps a skos:Concept ;
+    skos:inScheme or:LocationSource ;
+    skos:notation "device_gps" ;
+    skos:prefLabel "Device GPS"@en,
+        "端末GPS"@ja .
+
+or:LocationSource-manual a skos:Concept ;
+    skos:inScheme or:LocationSource ;
+    skos:notation "manual" ;
+    skos:prefLabel "Manual positioning"@en,
+        "手動位置指定"@ja .
+
+or:LocationSource-unknown a skos:Concept ;
+    skos:inScheme or:LocationSource ;
+    skos:notation "unknown" ;
+    skos:prefLabel "Unknown"@en,
+        "不明"@ja .
+
+or:Material-metal a skos:Concept ;
+    skos:inScheme or:Material ;
+    skos:notation "metal" ;
+    skos:prefLabel "Metal"@en,
+        "金属"@ja .
+
+or:Material-mixed a skos:Concept ;
+    skos:inScheme or:Material ;
+    skos:notation "mixed" ;
+    skos:prefLabel "Mixed materials"@en,
+        "複合材"@ja .
+
+or:Material-other a skos:Concept ;
+    skos:inScheme or:Material ;
+    skos:notation "other" ;
+    skos:prefLabel "Other material"@en,
+        "その他"@ja .
+
+or:Material-plastic a skos:Concept ;
+    skos:inScheme or:Material ;
+    skos:notation "plastic" ;
+    skos:prefLabel "Plastic"@en,
+        "プラスチック"@ja .
+
+or:Material-stone a skos:Concept ;
+    skos:inScheme or:Material ;
+    skos:notation "stone" ;
+    skos:prefLabel "Stone"@en,
+        "石材"@ja .
+
+or:Material-unknown a skos:Concept ;
+    skos:inScheme or:Material ;
+    skos:notation "unknown" ;
+    skos:prefLabel "Unknown"@en,
+        "不明"@ja .
+
+or:Material-wood a skos:Concept ;
+    skos:inScheme or:Material ;
+    skos:notation "wood" ;
+    skos:prefLabel "Wood"@en,
+        "木材"@ja .
+
+or:Presence-no a skos:Concept ;
+    skos:inScheme or:Presence ;
+    skos:notation "no" ;
+    skos:prefLabel "Observed absent"@en,
+        "なし"@ja .
+
+or:Presence-unknown a skos:Concept ;
+    skos:inScheme or:Presence ;
+    skos:notation "unknown" ;
+    skos:prefLabel "Unknown or unobserved"@en,
+        "不明・未確認"@ja .
+
+or:Presence-yes a skos:Concept ;
+    skos:inScheme or:Presence ;
+    skos:notation "yes" ;
+    skos:prefLabel "Observed present"@en,
+        "あり"@ja .
+
+or:Source-field_survey a skos:Concept ;
+    skos:inScheme or:Source ;
+    skos:notation "field_survey" ;
+    skos:prefLabel "Field survey"@en,
+        "現地調査"@ja .
+
+or:Verification-approved a skos:Concept ;
+    skos:inScheme or:Verification ;
+    skos:notation "approved" ;
+    skos:prefLabel "Approved for publication"@en,
+        "公開承認済み"@ja .
+
+or:armrests a owl:ObjectProperty ;
+    rdfs:label "Armrests"@en,
+        "肘掛け"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept ;
+    rdfs:seeAlso <https://wiki.openstreetmap.org/wiki/Key:armrest> .
+
+or:backrest a owl:ObjectProperty ;
+    rdfs:label "Backrest"@en,
+        "背もたれ"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept ;
+    rdfs:seeAlso <https://wiki.openstreetmap.org/wiki/Key:backrest> .
+
+or:condition a owl:ObjectProperty ;
+    rdfs:label "Physical condition"@en,
+        "状態"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:facilityIdentifier a owl:DatatypeProperty ;
+    rdfs:label "Facility identifier"@en,
+        "施設識別子"@ja ;
+    rdfs:domain or:RestingFacility ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range xsd:string .
+
+or:facilityType a owl:ObjectProperty ;
+    rdfs:label "Facility type"@en,
+        "施設種別"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:freeAccess a owl:ObjectProperty ;
+    rdfs:label "Free public access"@en,
+        "無料一般利用"@ja ;
+    rdfs:comment "Public release requires observed free public access."@en,
+        "公開データは無料一般利用が確認されたものに限る。"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:gpsAccuracyMetres a owl:DatatypeProperty ;
+    rdfs:label "Reported GPS accuracy (m)"@en,
+        "GPS精度（m）"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range xsd:decimal .
+
+or:inRelease a owl:ObjectProperty ;
+    rdfs:label "Included in release"@en,
+        "収録リリース"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range dcat:Dataset .
+
+or:latestObservation a owl:ObjectProperty ;
+    rdfs:label "Latest approved observation"@en,
+        "最新承認済み観察"@ja ;
+    rdfs:domain or:RestingFacility ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range or:SurveyObservation .
+
+or:locationSource a owl:ObjectProperty ;
+    rdfs:label "Positioning method"@en,
+        "位置取得方法"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:material a owl:ObjectProperty ;
+    rdfs:label "Seating material"@en,
+        "座席材質"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:observationIdentifier a owl:DatatypeProperty ;
+    rdfs:label "Observation identifier"@en,
+        "観察識別子"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range xsd:string .
+
+or:observedDate a owl:DatatypeProperty ;
+    rdfs:label "Observation date (JST)"@en,
+        "観察日（日本時間）"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range xsd:date .
+
+or:observedFacility a owl:ObjectProperty ;
+    rdfs:label "Observed facility"@en,
+        "観察対象施設"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range or:RestingFacility .
+
+or:observedGeometry a owl:ObjectProperty ;
+    rdfs:label "Observed position"@en,
+        "観察位置"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range geo:Geometry .
+
+or:recordCount a owl:DatatypeProperty ;
+    rdfs:label "Published facility count"@en,
+        "公開施設数"@ja ;
+    rdfs:domain dcat:Dataset ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range xsd:integer .
+
+or:seatHeightCentimetres a owl:DatatypeProperty ;
+    rdfs:label "Measured seat height (cm)"@en,
+        "実測座面高（cm）"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range xsd:decimal .
+
+or:seatingCapacity a owl:DatatypeProperty ;
+    rdfs:label "Estimated seating capacity (persons)"@en,
+        "推定着席人数（人）"@ja ;
+    rdfs:comment "Estimated capacity, not current seat availability."@en,
+        "推定着席人数であり、現在の空席数ではない。"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range xsd:integer .
+
+or:shelter a owl:ObjectProperty ;
+    rdfs:label "Fixed overhead shelter"@en,
+        "固定屋根"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:source a owl:ObjectProperty ;
+    rdfs:label "Collection source"@en,
+        "収集方法"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:stepFreeApproach a owl:ObjectProperty ;
+    rdfs:label "Observed step-free approach"@en,
+        "段差のない進入経路（観察）"@ja ;
+    rdfs:comment "Observed approach only; not accessibility certification."@en,
+        "観察結果であり、バリアフリー認証ではない。"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:verificationStatus a owl:ObjectProperty ;
+    rdfs:label "Review status"@en,
+        "審査状態"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:wheelchairSpace a owl:ObjectProperty ;
+    rdfs:label "Observed adjacent wheelchair space"@en,
+        "隣接車椅子スペース（観察）"@ja ;
+    rdfs:comment "Observed adjacent space; not a guarantee of accessibility."@en,
+        "隣接空間の観察結果であり、利用可能性を保証しない。"@ja ;
+    rdfs:domain or:SurveyObservation ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:range skos:Concept .
+
+or:Source a skos:ConceptScheme ;
+    rdfs:label "Collection sources"@en,
+        "収集方法"@ja .
+
+or:Verification a skos:ConceptScheme ;
+    rdfs:label "Review status"@en,
+        "審査状態"@ja .
+
+or:LocationSource a skos:ConceptScheme ;
+    rdfs:label "Positioning methods"@en,
+        "位置取得方法"@ja .
+
+or:Presence a skos:ConceptScheme ;
+    rdfs:label "Observation states"@en,
+        "観察状態"@ja .
+
+or:RestingFacility a owl:Class ;
+    rdfs:label "Resting facility"@en,
+        "休憩施設"@ja ;
+    rdfs:comment "A persistent identity for a publicly accessible resting facility."@en,
+        "一般利用可能な休憩施設の継続的な識別子。"@ja ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:subClassOf geo:Feature,
+        schema:Place .
+
+or:Condition a skos:ConceptScheme ;
+    rdfs:label "Condition categories"@en,
+        "状態区分"@ja .
+
+or:FacilityType a skos:ConceptScheme ;
+    rdfs:label "Facility types"@en,
+        "施設種別"@ja .
+
+or:Material a skos:ConceptScheme ;
+    rdfs:label "Materials"@en,
+        "材質"@ja .
+
+or:SurveyObservation a owl:Class ;
+    rdfs:label "Survey observation"@en,
+        "現地観察記録"@ja ;
+    rdfs:comment "A dated, approved record of the observed facility attributes, not a live state."@en,
+        "観察日時点の承認済み施設属性。リアルタイム状態ではない。"@ja ;
+    rdfs:isDefinedBy <https://rashedlab.github.io/openrest-ontology/ontology.ttl> ;
+    rdfs:subClassOf prov:Entity .
+
+<https://rashedlab.github.io/openrest-ontology/ontology.ttl> a owl:Ontology ;
+    rdfs:label "OpenRest Ontology"@en,
+        "OpenRest 休憩施設オントロジー"@ja ;
+    dct:creator "OpenRest Japan / Rashed Lab" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "1.0.0" .
+

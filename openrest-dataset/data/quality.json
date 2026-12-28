@@ -1,0 +1,35 @@
+{
+  "record_count": 0,
+  "facility_types": {},
+  "known_attribute_counts": {
+    "backrest": 0,
+    "armrests": 0,
+    "shelter": 0,
+    "free_access": 0,
+    "step_free": 0,
+    "wheelchair_space": 0,
+    "capacity": 0,
+    "seat_height_cm": 0,
+    "condition": 0,
+    "material": 0,
+    "gps_accuracy_m": 0
+  },
+  "completeness_percent": {
+    "backrest": null,
+    "armrests": null,
+    "shelter": null,
+    "free_access": null,
+    "step_free": null,
+    "wheelchair_space": null,
+    "capacity": null,
+    "seat_height_cm": null,
+    "condition": null,
+    "material": null,
+    "gps_accuracy_m": null
+  },
+  "first_observation_date": null,
+  "last_observation_date": null,
+  "gps_accuracy_over_20m": 0,
+  "nearby_pair_count_within_15m": 0,
+  "interpretation": "Nearby points may be distinct facilities. Completeness measures recorded attributes, not geographic coverage or accessibility certification."
+}

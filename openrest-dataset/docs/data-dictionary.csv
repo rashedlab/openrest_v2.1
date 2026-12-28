@@ -1,0 +1,22 @@
+﻿field,type,label_ja,definition_en
+id,string,施設ID,Stable public facility identifier; defaults to first approved observation ID.
+observation_id,string,観察ID,Identifier of latest accepted observation.
+observed_date,date,観察日,JST date of observation; legacy date retained for older imports.
+latitude,decimal,緯度,WGS84 latitude in degrees.
+longitude,decimal,経度,WGS84 longitude in degrees.
+location_source,enum,位置情報源,"device_gps, manual or unknown."
+gps_accuracy_m,number|null,GPS精度,Device-reported accuracy in meters; null if unavailable.
+facility_type,enum,施設種類,"bench, shelter, parklet, bus_stop, indoor, picnic, other."
+capacity,integer|null,座席数,Estimated number of people seated; null if unknown.
+seat_height_cm,number|null,座面高さ,Measured seat height in cm; null if not measured.
+backrest,enum,背もたれ,"Backrest; yes, no, unknown."
+armrests,enum,肘掛け,"Armrests; yes, no, unknown."
+shelter,enum,屋根,"Fixed overhead shelter; yes, no, unknown."
+free_access,enum,無料利用,"Free public access (must be yes for publication); yes, no, unknown."
+step_free,enum,段差なし,"Observed step-free approach, not certification; yes, no, unknown."
+wheelchair_space,enum,車椅子スペース,"Observed adjacent wheelchair space; yes, no, unknown."
+condition,enum,状態,"good, fair, poor, unknown."
+material,enum,材質,"wood, metal, stone, plastic, mixed, other, unknown."
+source,string,情報源,field_survey only.
+verification_status,string,審査状態,approved only.
+license,URI,ライセンス,CC BY 4.0 URL.

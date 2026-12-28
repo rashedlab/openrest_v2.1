@@ -1,0 +1,31 @@
+{
+  "title": "OpenRest Japan — approved public resting places",
+  "version": "2026-12-28.4f53cda18c2b",
+  "release_date": "2026-12-28",
+  "schema_version": "1.1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "OpenRest Japan / Rashed Lab",
+  "record_count": 0,
+  "geographic_scope": "Independently surveyed public resting places; Kobe pilot planned",
+  "spatial_reference": "WGS84 (EPSG:4326)",
+  "provenance": "Contributor field survey, consent and human review; latest accepted observation per facility",
+  "limitations": "Not exhaustive; no real-time occupancy, route guarantee, or accessibility certification. Unknown is not no. No private photos or notes.",
+  "files": {
+    "openrest.json": {
+      "bytes": 321,
+      "sha256": "9e0fec4e1e58b38a405ec8db07a64a63507c5b03d170c6310bf48245d88c8c2b"
+    },
+    "openrest.csv": {
+      "bytes": 243,
+      "sha256": "2c9e3d8c70c61cb9ef42b28ed901dc96f28c549230a0fcd4847b44b752253eb5"
+    },
+    "openrest.geojson": {
+      "bytes": 113,
+      "sha256": "7205da0ecb8cd9e0c34ed89d2c6536361770945f685fbdab33ab978ae2989d4c"
+    },
+    "quality.json": {
+      "bytes": 911,
+      "sha256": "310b8ed7a0ac8666d4e5fc9b401e088414e3509860eac20a6843da2ba227d53a"
+    }
+  }
+}

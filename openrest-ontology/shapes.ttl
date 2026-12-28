@@ -1,0 +1,140 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix wgs1: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+or:FacilityShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:facilityIdentifier ;
+            sh:pattern "^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$" ],
+        [ sh:class geo:Geometry ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path geo:hasGeometry ],
+        [ sh:class or:SurveyObservation ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path or:latestObservation ] ;
+    sh:targetClass or:RestingFacility .
+
+or:GeometryShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 90 ;
+            sh:minCount 1 ;
+            sh:minInclusive -90 ;
+            sh:path wgs1:lat ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 180 ;
+            sh:minCount 1 ;
+            sh:minInclusive -180 ;
+            sh:path wgs1:long ],
+        [ sh:datatype geo:wktLiteral ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path geo:asWKT ] ;
+    sh:targetClass geo:Geometry .
+
+or:ObservationShape a sh:NodeShape ;
+    sh:property [ sh:in ( <https://creativecommons.org/licenses/by/4.0/> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dct:license ],
+        [ sh:class or:RestingFacility ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path or:observedFacility ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 100000 ;
+            sh:minInclusive 0 ;
+            sh:path or:gpsAccuracyMetres ],
+        [ sh:in ( or:Presence-yes ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:freeAccess ],
+        [ sh:in ( or:Verification-approved ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:verificationStatus ],
+        [ sh:in ( or:Presence-yes or:Presence-no or:Presence-unknown ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:armrests ],
+        [ sh:in ( or:Source-field_survey ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:source ],
+        [ sh:in ( or:Material-wood or:Material-metal or:Material-stone or:Material-plastic or:Material-mixed or:Material-other or:Material-unknown ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:material ],
+        [ sh:in ( or:Presence-yes or:Presence-no or:Presence-unknown ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:shelter ],
+        [ sh:in ( or:Presence-yes or:Presence-no or:Presence-unknown ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:stepFreeApproach ],
+        [ sh:in ( or:Presence-yes or:Presence-no or:Presence-unknown ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:backrest ],
+        [ sh:in ( or:Presence-yes or:Presence-no or:Presence-unknown ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:wheelchairSpace ],
+        [ sh:class geo:Geometry ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path or:observedGeometry ],
+        [ sh:in ( or:LocationSource-device_gps or:LocationSource-manual or:LocationSource-unknown ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:locationSource ],
+        [ sh:in ( or:FacilityType-bench or:FacilityType-bus_stop or:FacilityType-indoor or:FacilityType-other or:FacilityType-parklet or:FacilityType-picnic or:FacilityType-shelter ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:facilityType ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:observedDate ],
+        [ sh:class dcat:Dataset ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path or:inRelease ],
+        [ sh:in ( or:Condition-good or:Condition-fair or:Condition-poor or:Condition-unknown ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:condition ],
+        [ sh:datatype xsd:integer ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 10000 ;
+            sh:minInclusive 1 ;
+            sh:path or:seatingCapacity ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 300 ;
+            sh:minInclusive 0 ;
+            sh:path or:seatHeightCentimetres ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path or:observationIdentifier ;
+            sh:pattern "^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$" ] ;
+    sh:targetClass or:SurveyObservation .
+

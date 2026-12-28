@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "notice": "UNVERIFIED SURVEY TARGETS; not approved resting facilities",
+  "attribution": "Kobe City publications (reference); Wikidata (CC0)",
+  "license": "Landmark coordinates: CC0-1.0 (Wikidata). Municipal pages are cited as references only.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "KOBE-P04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.1930556,
+          34.6872222
+        ]
+      },
+      "properties": {
+        "id": "KOBE-P04",
+        "name_en": "Parklet near Kobe City Museum",
+        "name_ja": "神戸市立博物館前",
+        "facility_type_hint": "parklet",
+        "municipality": "Kobe, Hyogo, Japan",
+        "location_hint": "24 Kyomachi; outside museum",
+        "coordinate_precision": "landmark_only",
+        "coordinate_source": "https://www.wikidata.org/wiki/Q3330666",
+        "coordinate_license": "CC0-1.0",
+        "source_url": "https://www.city.kobe.lg.jp/a83166/kobeparklet.html",
+        "source_type": "municipal_reference",
+        "source_checked_date": "2026-12-28",
+        "status": "unverified_candidate",
+        "reuse_note": "Factual survey lead only; source material not redistributed. No assertion of current access, seats or condition."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KOBE-P06",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.19525,
+          34.6930281
+        ]
+      },
+      "properties": {
+        "id": "KOBE-P06",
+        "name_en": "Parklet near Kobe Hankyu",
+        "name_ja": "神戸阪急前",
+        "facility_type_hint": "parklet",
+        "municipality": "Kobe, Hyogo, Japan",
+        "location_hint": "8-1-8 Onoedori, Chuo-ku",
+        "coordinate_precision": "landmark_only",
+        "coordinate_source": "https://www.wikidata.org/wiki/Q11270319",
+        "coordinate_license": "CC0-1.0",
+        "source_url": "https://www.city.kobe.lg.jp/a83166/kobeparklet.html",
+        "source_type": "municipal_reference",
+        "source_checked_date": "2026-12-28",
+        "status": "unverified_candidate",
+        "reuse_note": "Factual survey lead only; source material not redistributed. No assertion of current access, seats or condition."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "KOBE-W01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.2,
+          34.69
+        ]
+      },
+      "properties": {
+        "id": "KOBE-W01",
+        "name_en": "City Hall Building 1, 24F observation lobby",
+        "name_ja": "神戸市役所1号館24階展望ロビー",
+        "facility_type_hint": "indoor",
+        "municipality": "Kobe, Hyogo, Japan",
+        "location_hint": "6-5-1 Kanocho, Chuo-ku; 24F",
+        "coordinate_precision": "landmark_only",
+        "coordinate_source": "https://www.wikidata.org/wiki/Q3198121",
+        "coordinate_license": "CC0-1.0",
+        "source_url": "https://www.city.kobe.lg.jp/a36279/926306357387.html",
+        "source_type": "municipal_reference",
+        "source_checked_date": "2026-12-28",
+        "status": "unverified_candidate",
+        "reuse_note": "Factual survey lead only; source material not redistributed. No assertion of current access, seats or condition. Source coordinate is rounded to 0.01 degree, so it can be several hundred metres off; use the address."
+      }
+    }
+  ]
+}

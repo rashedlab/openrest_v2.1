@@ -1,0 +1,22 @@
+﻿dataset_field,rdf_property,label_en,label_ja
+id,facilityIdentifier,Facility identifier,施設識別子
+observation_id,observationIdentifier,Observation identifier,観察識別子
+latitude,wgs:lat,Latitude,緯度
+longitude,wgs:long,Longitude,経度
+license,dct:license,License,ライセンス
+facility_type,facilityType,Facility type,施設種別
+location_source,locationSource,Positioning method,位置取得方法
+gps_accuracy_m,gpsAccuracyMetres,Reported GPS accuracy (m),GPS精度（m）
+capacity,seatingCapacity,Estimated seating capacity (persons),推定着席人数（人）
+seat_height_cm,seatHeightCentimetres,Measured seat height (cm),実測座面高（cm）
+backrest,backrest,Backrest,背もたれ
+armrests,armrests,Armrests,肘掛け
+shelter,shelter,Fixed overhead shelter,固定屋根
+free_access,freeAccess,Free public access,無料一般利用
+step_free,stepFreeApproach,Observed step-free approach,段差のない進入経路（観察）
+wheelchair_space,wheelchairSpace,Observed adjacent wheelchair space,隣接車椅子スペース（観察）
+condition,condition,Physical condition,状態
+material,material,Seating material,座席材質
+source,source,Collection source,収集方法
+verification_status,verificationStatus,Review status,審査状態
+observed_date,observedDate,Observation date (JST),観察日（日本時間）

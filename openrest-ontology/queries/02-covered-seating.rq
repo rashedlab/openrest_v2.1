@@ -1,0 +1,6 @@
+PREFIX or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#>
+SELECT ?facility ?capacity WHERE {
+  ?facility or:latestObservation ?obs .
+  ?obs or:shelter or:Presence-yes ; or:freeAccess or:Presence-yes .
+  OPTIONAL { ?obs or:seatingCapacity ?capacity }
+}

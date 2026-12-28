@@ -1,0 +1,6 @@
+PREFIX or: <https://rashedlab.github.io/openrest-ontology/ontology.ttl#>
+SELECT ?property (COUNT(DISTINCT ?facility) AS ?unknownCount) WHERE {
+  ?facility or:latestObservation ?obs .
+  VALUES ?property { or:backrest or:armrests or:shelter or:stepFreeApproach or:wheelchairSpace }
+  ?obs ?property or:Presence-unknown .
+} GROUP BY ?property

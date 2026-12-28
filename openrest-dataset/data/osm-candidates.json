@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "title": "OpenRest survey targets — OpenStreetMap benches",
+  "notice": "UNVERIFIED SURVEY TARGETS; not approved resting facilities",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors",
+  "source_url": "https://www.openstreetmap.org/copyright",
+  "candidate_count": 1,
+  "candidates": [
+    {
+      "id": "OSM-1911042192",
+      "name_en": "Memorial bench near Shin-Nagata",
+      "name_ja": "鎮魂と復興のベンチ",
+      "facility_type_hint": "bench",
+      "municipality": "Kobe, Hyogo, Japan",
+      "location_hint": "Nagata ward, near Shin-Nagata. Outside the central pilot; seating use must be checked.",
+      "latitude": 34.65448,
+      "longitude": 135.14595,
+      "coordinate_precision": "mapped_point_unverified",
+      "coordinate_source": "https://www.openstreetmap.org/node/1911042192",
+      "coordinate_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source_url": "https://mapcarta.com/ja/N1911042192",
+      "source_type": "openstreetmap",
+      "source_checked_date": "2026-12-28",
+      "source_object_timestamp": null,
+      "status": "unverified_candidate",
+      "reuse_note": "OpenStreetMap node and rounded position as displayed by Mapcarta; direct live node not retrievable here. © OpenStreetMap contributors; ODbL. No current access/condition verified."
+    }
+  ],
+  "source_snapshot": null
+}
